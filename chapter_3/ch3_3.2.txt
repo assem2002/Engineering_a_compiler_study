@@ -1,0 +1,22 @@
+1)
+
+***Non-terminals are written in caps***
+
+DERIVED -->     <name> DERIVED
+        |       name DERIVED
+        | name
+        |<name>
+
+ALSODERVIES --> \n | DERIVED ALSODERVIES
+            | ε
+
+Backus --> <name> ::= DERIVED ALSODERIVES
+
+
+
+2) I don't really get the question, but here is my interpertation:
+- parenthsis contribute greatly in the length of the tree due to its way of reseting the whole process of derving 
+an algebric expression.
+- I think the other precedence-operator don't do that reset (an intermediate step)
+- for sure if we magically have a single producer, the derivation would be faster
+- so yeah many the productions, many the derivation; and for sure the length of the input contributes here specially if its in the high precedence zone going to low precedence.
